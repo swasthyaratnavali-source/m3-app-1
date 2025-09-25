@@ -1,9 +1,4 @@
-components:
-- components: []
-  layout_properties: {slot: nav-right}
-  name: content_panel
-  properties: {col_widths: '{}'}
-  type: ColumnPanel
+components: []
 container:
   properties: {html: '@theme:standard-page.html'}
   type: HtmlTemplate
